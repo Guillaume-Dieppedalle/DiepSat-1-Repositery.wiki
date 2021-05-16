@@ -6,7 +6,7 @@ Article avec Vidéo sur le montage et le test d'une carte AmbaSat-1:
 
 [https://teaandtechtime.com/getting-started-with-the-ambasat-1/](https://teaandtechtime.com/getting-started-with-the-ambasat-1/)
 
-Le GitHub de Michael Kamprath (Projet Ambasat avec le même capteur UV,IR,Visible que notre projet:
+Le GitHub de Michael Kamprath, projet Ambasat avec le même capteur UV,IR,Visible que notre projet:
 
 [Michael Kamprath GitHub](https://github.com/michaelkamprath/ambasat1-flight-software)
 
