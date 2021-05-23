@@ -13,3 +13,8 @@ Le GitHub de Michael Kamprath, projet Ambasat avec le même capteur UV,IR,Visibl
 
 [Michael Kamprath GitHub](https://github.com/michaelkamprath/ambasat1-flight-software)
 
+Comment créer un Dashboard custom pour le DiepSat-1
+
+[https://fredricraab.wordpress.com/creating-an-ambasat-dashboard-with-tago-io/](https://fredricraab.wordpress.com/creating-an-ambasat-dashboard-with-tago-io/)
+
+/Users/guyom/Desktop/Ambasat/Docs/IMG_0127.png.webp
