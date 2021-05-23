@@ -13,6 +13,9 @@ Le GitHub de Michael Kamprath, projet Ambasat avec le même capteur UV,IR,Visibl
 
 [Michael Kamprath GitHub](https://github.com/michaelkamprath/ambasat1-flight-software)
 
-Comment créer un Dashboard custom pour le DiepSat-1
+Créer une app The Thing Network custom pour le Diepsat-1:
+[https://fredricraab.wordpress.com/creating-a-ttn-application-for-ambisat/](https://fredricraab.wordpress.com/creating-a-ttn-application-for-ambisat/)
+
+Comment créer un Dashboard custom pour le DiepSat-1 une fois l'app The Thing Network crée pour exploiter les datas de façon graphique :
 
 [https://fredricraab.wordpress.com/creating-an-ambasat-dashboard-with-tago-io/](https://fredricraab.wordpress.com/creating-an-ambasat-dashboard-with-tago-io/)
